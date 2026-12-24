@@ -4,5 +4,5 @@
 user: thanhtung
 pass: H****@2025
 link upload firmware OTA: 
-https://raw.githubusercontent.com/lethanhtung712/den_nlmt/main/firmware.bin
+https://raw.githubusercontent.com/lethanhtung712/den_nlmt/main/firmwarev1.bin
 
